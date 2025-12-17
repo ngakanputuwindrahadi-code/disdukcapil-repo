@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: dukcapil-pindaii-demo
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app"
+    autoDeploy: true
+    envVars:
+      - key: APP_SECRET
+        value: "dummy-secret-key"
+      - key: ADMIN_KEY
+        value: "admin123"
+      - key: BASE_URL
+        value: "https://dukcapil-pindaii-demo.onrender.com"

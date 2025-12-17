@@ -1,0 +1,29 @@
+{
+  "pindai": {
+    "AS6171_c7492661-a4f8-d966-d96e-2ac9cc0a17e0": {
+      "title": "Layanan Terpusat - Pindai (Dummy)",
+      "subtitle": "ID: AS6171_c7492661-a4f8-d966-d96e-2ac9cc0a17e0",
+      "description": "Halaman dummy yang meniru struktur URL dan dapat diubah dari halaman admin.",
+      "badge": "STATUS: TERBIT",
+      "qr_text": "QR/Barcode Dummy",
+      "qr_payload": "https://dukcapil-pindaii-demo.onrender.com/Terpusat/Pindai/AS6171_c7492661-a4f8-d966-d96e-2ac9cc0a17e0/",
+      "details": {
+        "Nama Suami": "Ngakan Putu Windra Hadi",
+        "Nama Istri": "Pangulat Anas Sari",
+        "Tanggal Lapor": "13-06-2025",
+        "Daerah": "Pemerintah Kota Bandar Lampung",
+        "Tgl Penandatanganan": "13-06-2025"
+      },
+      "links": [
+        {
+          "text": "Unduh Dokumen",
+          "href": "#"
+        },
+        {
+          "text": "Panduan",
+          "href": "#"
+        }
+      ]
+    }
+  }
+}
